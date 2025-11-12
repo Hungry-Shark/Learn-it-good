@@ -1,0 +1,5 @@
+{
+  "name": "YouTube Learning Checkpoint",
+  "description": "An application that allows users to load a YouTube playlist, select videos, and use a Gemini-powered AI chat to ask questions and save annotations for each video, with all data persisted in Firebase.",
+  "requestFramePermissions": []
+}
